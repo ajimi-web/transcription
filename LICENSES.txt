@@ -317,3 +317,38 @@ Changes: re-packed for the browser.
 ================ ASAP dataset ================
 The beat estimation model was trained on the ASAP dataset (CC BY-NC-SA 4.0).
 https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+================ Kim Vocal 2 (MDX-Net) ================
+Model by Kimberley Jensen, distributed through the Ultimate Vocal Remover project by Anjok07 and contributors.
+https://github.com/Anjok07/ultimatevocalremovergui
+The UVR project asks third-party applications to credit UVR and its developers when using its code or models.
+No separate license statement for this model was found. This application is not affiliated with UVR.
+MDX-Net architecture: KUIELab and Woosung Choi (MIT).
+Changes: weights stored as 16-bit floating point / re-packed for the browser.
+
+================ SwiftF0 ================
+MIT License
+Copyright (c) Lars Nieradzik
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+================ Salamander Grand Piano V3 ================
+Author: Alexander Holm
+Creative Commons Attribution 3.0 - https://creativecommons.org/licenses/by/3.0/
+Changes: 4 of 16 velocity layers, MP3 version by @audio-samples, re-packed for the browser.
