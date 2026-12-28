@@ -326,6 +326,13 @@ No separate license statement for this model was found. This application is not 
 MDX-Net architecture: KUIELab and Woosung Choi (MIT).
 Changes: weights stored as 16-bit floating point / re-packed for the browser.
 
+================ UVR MDX-NET Karaoke 2 (MDX-Net) ================
+Model distributed through the Ultimate Vocal Remover project by Anjok07 and contributors.
+https://github.com/Anjok07/ultimatevocalremovergui
+The UVR project asks third-party applications to credit UVR and its developers when using its code or models.
+No separate license statement for this model was found. This application is not affiliated with UVR.
+Changes: weights stored as 16-bit floating point / re-packed for the browser.
+
 ================ SwiftF0 ================
 MIT License
 Copyright (c) Lars Nieradzik
