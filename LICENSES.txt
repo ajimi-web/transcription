@@ -359,3 +359,10 @@ SOFTWARE.
 Author: Alexander Holm
 Creative Commons Attribution 3.0 - https://creativecommons.org/licenses/by/3.0/
 Changes: 4 of 16 velocity layers, MP3 version by @audio-samples, re-packed for the browser.
+
+================ Ensemble transcription and melody models (own work) ================
+Trained by the author of this application on synthesized ensembles. Sources used for training only (none of the recordings or scores are included):
+- Sonatina Symphonic Orchestra by Mattias Westlund, packaged by Peter Eastman (Creative Commons Sampling Plus 1.0) https://github.com/peastman/sso
+- POP909 Dataset, Music X Lab (MIT) https://github.com/music-x-lab/POP909-Dataset
+- Scores bundled with music21 https://github.com/cuthbertLab/music21
+- FluidR3 GM (MIT), TimGM6mb sound fonts
